@@ -1,0 +1,4 @@
+interface:
+  display_name: "cnp-debug"
+  short_description: "Find the root cause before any fix"
+  default_prompt: "Use $cnp-debug to find why this test is failing."

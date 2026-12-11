@@ -1,0 +1,4 @@
+interface:
+  display_name: "cnp-scan-pr"
+  short_description: "Full verified review of one change"
+  default_prompt: "Use $cnp-scan-pr to run a full review of my current branch before I merge it."

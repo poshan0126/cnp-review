@@ -1,0 +1,10 @@
+{
+  "name": "cnp-review",
+  "version": "0.0.1",
+  "description": "Full-repo and PR review across code review, security audit, bug hunting, tests and simplification, with independent verification of every finding and an optional second-opinion model.",
+  "author": { "name": "Poshan Pandey" },
+  "homepage": "https://github.com/poshan0126/cnp-review",
+  "repository": "https://github.com/poshan0126/cnp-review",
+  "license": "MIT",
+  "keywords": ["code-review", "security", "bug-hunting", "testing", "simplify"]
+}

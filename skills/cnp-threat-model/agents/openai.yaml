@@ -1,0 +1,4 @@
+interface:
+  display_name: "cnp-threat-model"
+  short_description: "Write or update SECURITY_MODEL.md"
+  default_prompt: "Use $cnp-threat-model to draft a threat model for this repository."

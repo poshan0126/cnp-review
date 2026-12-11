@@ -1,0 +1,4 @@
+interface:
+  display_name: "cnp-verify"
+  short_description: "Decide which reported findings are real"
+  default_prompt: "Use $cnp-verify to triage the findings in this report against the code."

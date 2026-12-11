@@ -1,0 +1,25 @@
+name: Agent compatibility
+description: A skill does not load, trigger or run in an agent.
+labels: ["compatibility"]
+body:
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and version
+      placeholder: Gemini CLI 0.59
+    validations:
+      required: true
+  - type: input
+    id: install
+    attributes:
+      label: How you installed
+      placeholder: npx skills add, plugin, or copied to .agents/skills/
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened
+      description: What you asked, what the agent did, and any error.
+    validations:
+      required: true

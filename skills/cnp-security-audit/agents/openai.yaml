@@ -1,0 +1,4 @@
+interface:
+  display_name: "cnp-security-audit"
+  short_description: "Read-only security audit of code"
+  default_prompt: "Use $cnp-security-audit to check this change for security vulnerabilities."

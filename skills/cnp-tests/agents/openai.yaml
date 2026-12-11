@@ -1,0 +1,4 @@
+interface:
+  display_name: "cnp-tests"
+  short_description: "Review tests and CI gates as code"
+  default_prompt: "Use $cnp-tests to check whether the tests in this change can fail."

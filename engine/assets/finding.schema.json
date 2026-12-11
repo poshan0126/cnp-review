@@ -1,0 +1,161 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/poshan0126/cnp-review/engine/assets/finding.schema.json",
+  "title": "cnp-review finding",
+  "type": "object",
+  "required": [
+    "title",
+    "domain",
+    "severity",
+    "confidence",
+    "status",
+    "file",
+    "evidence"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 3
+    },
+    "domain": {
+      "enum": [
+        "review",
+        "security",
+        "bugs",
+        "tests",
+        "simplify"
+      ]
+    },
+    "category": {
+      "type": "string",
+      "description": "Short slug: idor, sqli, race, swallowed-error, missing-test, dead-code..."
+    },
+    "severity": {
+      "enum": [
+        "critical",
+        "high",
+        "medium",
+        "low",
+        "info"
+      ]
+    },
+    "confidence": {
+      "enum": [
+        0,
+        25,
+        50,
+        75,
+        100
+      ]
+    },
+    "status": {
+      "enum": [
+        "confirmed",
+        "needs_validation",
+        "unclear",
+        "rejected"
+      ]
+    },
+    "file": {
+      "type": "string"
+    },
+    "line": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "end_line": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "fingerprint": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/@+-]*$",
+      "description": "Root cause id: <category>:<file>:<symbol>. No line, agent, severity or verdict."
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "file",
+          "quote"
+        ],
+        "properties": {
+          "file": {
+            "type": "string"
+          },
+          "line": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "quote": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "scenario": {
+      "type": "string"
+    },
+    "fix": {
+      "type": "string"
+    },
+    "label": {
+      "enum": [
+        "Blocker",
+        "Fix",
+        "Consider",
+        "Nit",
+        "Question"
+      ]
+    },
+    "pre_existing": {
+      "type": "boolean"
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "variant_of": {
+      "type": "string"
+    },
+    "second_check": {
+      "type": "object",
+      "properties": {
+        "verdict": {
+          "enum": [
+            "confirmed",
+            "rejected",
+            "unclear",
+            "needs_validation"
+          ]
+        },
+        "by": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        }
+      }
+    },
+    "fix_class": {
+      "enum": [
+        "auto",
+        "manual",
+        "advisory"
+      ]
+    }
+  }
+}

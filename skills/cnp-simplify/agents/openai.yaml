@@ -1,0 +1,4 @@
+interface:
+  display_name: "cnp-simplify"
+  short_description: "Smaller code with the same behavior"
+  default_prompt: "Use $cnp-simplify to suggest simplifications for the code I changed."

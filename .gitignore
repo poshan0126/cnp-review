@@ -1,0 +1,5 @@
+.cnp/
+node_modules/
+.DS_Store
+/evals/
+/bench/

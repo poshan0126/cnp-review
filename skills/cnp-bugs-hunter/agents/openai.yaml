@@ -1,0 +1,4 @@
+interface:
+  display_name: "cnp-bugs-hunter"
+  short_description: "Hunt for bugs with proof for each one"
+  default_prompt: "Use $cnp-bugs-hunter to find what could break in this change."

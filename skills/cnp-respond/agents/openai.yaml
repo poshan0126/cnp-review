@@ -1,0 +1,4 @@
+interface:
+  display_name: "cnp-respond"
+  short_description: "Answer review comments with evidence"
+  default_prompt: "Use $cnp-respond to check and answer the review comments on my pull request."

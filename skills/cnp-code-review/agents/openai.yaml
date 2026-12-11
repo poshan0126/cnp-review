@@ -1,0 +1,4 @@
+interface:
+  display_name: "cnp-code-review"
+  short_description: "Correctness and quality review of code"
+  default_prompt: "Use $cnp-code-review to review my uncommitted changes."

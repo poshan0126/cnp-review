@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/poshan0126/cnp-review/engine/assets/config.schema.json",
+  "title": "cnp-review config (~/.config/cnp-review/config.json or .cnp/config.json)",
+  "type": "object",
+  "properties": {
+    "secondOpinion": {
+      "type": "object",
+      "required": [
+        "when",
+        "agents"
+      ],
+      "properties": {
+        "when": {
+          "enum": [
+            "always",
+            "high-only",
+            "on-demand",
+            "off"
+          ]
+        },
+        "agents": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "enum": [
+                  "codex",
+                  "claude",
+                  "gemini",
+                  "cursor",
+                  "opencode",
+                  "kilo",
+                  "copilot",
+                  "antigravity",
+                  "qwen",
+                  "kiro",
+                  "droid",
+                  "amp",
+                  "pi",
+                  "goose"
+                ]
+              },
+              "model": {
+                "type": "string"
+              },
+              "timeoutSeconds": {
+                "type": "integer",
+                "minimum": 30
+              }
+            }
+          }
+        }
+      }
+    },
+    "minConfidence": {
+      "enum": [
+        50,
+        75,
+        100
+      ],
+      "default": 75
+    },
+    "allowRunningTests": {
+      "enum": [
+        "ask",
+        "never"
+      ],
+      "default": "ask"
+    },
+    "testCommand": {
+      "type": "string"
+    },
+    "failOn": {
+      "enum": [
+        "critical",
+        "high",
+        "medium",
+        "low",
+        "never"
+      ],
+      "default": "high"
+    }
+  }
+}

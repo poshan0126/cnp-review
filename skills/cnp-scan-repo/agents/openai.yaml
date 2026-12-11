@@ -1,0 +1,4 @@
+interface:
+  display_name: "cnp-scan-repo"
+  short_description: "Full verified audit of a whole repository"
+  default_prompt: "Use $cnp-scan-repo to audit this repository and report what is wrong with it."

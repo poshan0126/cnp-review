@@ -1,0 +1,4 @@
+interface:
+  display_name: "cnp-variants"
+  short_description: "Find the same bug in other places"
+  default_prompt: "Use $cnp-variants to find other places with the same root cause as this bug."

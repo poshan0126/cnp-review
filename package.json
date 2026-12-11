@@ -1,0 +1,44 @@
+{
+  "name": "cnp-review",
+  "version": "0.0.1",
+  "description": "Code review, security audit, bug hunting, test review and simplification skills for any coding agent: Claude Code, Codex, Cursor, Gemini CLI, Copilot, OpenCode, Antigravity and more.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Poshan Pandey",
+  "homepage": "https://github.com/poshan0126/cnp-review",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/poshan0126/cnp-review.git"
+  },
+  "keywords": [
+    "agent-skills",
+    "code-review",
+    "security-audit",
+    "bug-hunting",
+    "claude-code",
+    "codex",
+    "cursor",
+    "gemini-cli",
+    "opencode",
+    "copilot"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "sync": "node scripts/sync-engine.mjs",
+    "check": "node scripts/sync-engine.mjs --check && node scripts/lint-skills.mjs && node --test tests/*.test.mjs",
+    "lint": "node scripts/lint-skills.mjs"
+  },
+  "files": [
+    "skills",
+    "engine",
+    ".claude-plugin",
+    "README.md",
+    "COMPATIBILITY.md",
+    "SECURITY.md",
+    "LICENSE",
+    "NOTICE.md"
+  ]
+}

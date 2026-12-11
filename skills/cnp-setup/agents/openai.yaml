@@ -1,0 +1,4 @@
+interface:
+  display_name: "cnp-setup"
+  short_description: "Choose a second-opinion reviewer model"
+  default_prompt: "Use $cnp-setup to choose a second-opinion model for my reviews."

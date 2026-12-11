@@ -1,0 +1,48 @@
+name: Missed or wrong finding
+description: The review missed a real bug, or reported something that is not a bug.
+labels: ["review-quality"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What happened
+      options:
+        - Missed a real bug
+        - Reported something that is not a bug
+        - Wrong severity or explanation
+    validations:
+      required: true
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      placeholder: cnp-scan-pr
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Agent, model and effort
+      placeholder: Claude Code 2.1.345, claude-opus-5-5, medium
+    validations:
+      required: true
+  - type: input
+    id: change
+    attributes:
+      label: The change reviewed
+      description: Link to the PR or commit if public. Otherwise describe it.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: The bug that was missed, or why the finding is wrong
+      description: File, line and the input that triggers it, if you know them.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Review output
+      description: Paste the report or findings.json. Remove anything private.
+      render: markdown

@@ -1,0 +1,12 @@
+{
+  "name": "cnp-review",
+  "owner": { "name": "Poshan Pandey" },
+  "plugins": [
+    {
+      "name": "cnp-review",
+      "source": "./",
+      "description": "Full-repo and PR review across code review, security audit, bug hunting, tests and simplification, with independent verification and an optional second-opinion model.",
+      "version": "0.0.1"
+    }
+  ]
+}
