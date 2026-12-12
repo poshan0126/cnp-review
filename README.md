@@ -2,6 +2,8 @@
 
 <h1><img src="docs/images/logo.svg" alt="" width="48" height="48" align="top">&nbsp;cnp-review</h1>
 
+[![HOL Guard](https://img.shields.io/endpoint?url=https%3A%2F%2Fhol.org%2Fapi%2Fregistry%2Fbadges%2Fplugin%3Fslug%3Dposhan0126%252Fcnp-review%26metric%3Drelease)](https://hol.org/registry/plugins/poshan0126%2Fcnp-review?utm_source=hol_marketplace&utm_medium=plugins_badge&utm_campaign=plugins&utm_content=poshan0126%2Fcnp-review&ref=plugin-author-56d74968)
+
 <p>
   <a href="https://skills.sh/poshan0126/cnp-review"><img src="https://skills.sh/b/poshan0126/cnp-review" alt="skills.sh installs"></a>
   <a href="https://github.com/poshan0126/cnp-review/actions/workflows/check.yml"><img src="https://github.com/poshan0126/cnp-review/actions/workflows/check.yml/badge.svg" alt="CI status"></a>
