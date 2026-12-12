@@ -2,6 +2,13 @@
 
 <h1><img src="docs/images/logo.svg" alt="" width="48" height="48" align="top">&nbsp;cnp-review</h1>
 
+<p>
+  <a href="https://skills.sh/poshan0126/cnp-review"><img src="https://skills.sh/b/poshan0126/cnp-review" alt="skills.sh installs"></a>
+  <a href="https://github.com/poshan0126/cnp-review/actions/workflows/check.yml"><img src="https://github.com/poshan0126/cnp-review/actions/workflows/check.yml/badge.svg" alt="CI status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/poshan0126/cnp-review" alt="MIT license"></a>
+  <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent%20Skills-13%20skills-blue" alt="13 Agent Skills"></a>
+</p>
+
 cnp-review is a set of 13 Agent Skills that turn your coding agent into a careful reviewer. It reviews code changes and whole codebases for bugs, security holes, weak tests and needless complexity, then gives you one ranked report with the exact lines and the input that triggers each problem.
 
 It is built and tested with Claude Code on Claude Opus 5.5. **Suggested: Claude Opus 5.5 or newer, at medium effort or higher.** It works in any agent that loads [Agent Skills](https://agentskills.io): Codex, Cursor, Gemini CLI, GitHub Copilot, OpenCode, Antigravity, Kiro, Amp and others.
